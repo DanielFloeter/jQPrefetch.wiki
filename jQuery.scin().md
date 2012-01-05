@@ -1,0 +1,1 @@
+Minimize disturbing page load or lazy img render effects with "unobtrusive Javascript".
