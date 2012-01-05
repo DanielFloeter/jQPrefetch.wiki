@@ -13,4 +13,6 @@ The layout build has no flickering and is not disturbed.
 2. It load HTML content for the found anchors
 3. Site changing is fast only client-side with JS/CSS without network cycles
 
-[http://www.kometschuh.de/scin.html](http://www.kometschuh.de/scin.html)
+##
+* [http://www.kometschuh.de/scin.html](http://www.kometschuh.de/scin.html)
+* [http://www.kometschuh.de/technical%20jQuery.scin.pdf](http://www.kometschuh.de/technical%20jQuery.scin.pdf)
