@@ -1,6 +1,5 @@
 * Minimize disturbing page load or lazy img render effects with "unobtrusive Javascript".
 * Preload HTML content and enhance page loading and changing.
-* The user should not intercepted with network circles and loading time.
 
 The user should not intercepted with network circles and loading time. The Javascript is unobtrusive, if JS is not available the website is working anyway with the common doing.
 
