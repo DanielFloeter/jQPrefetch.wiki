@@ -23,3 +23,7 @@ The layout build has no flickering and is not disturbed.
 ### more stuff:
 * [http://www.kometschuh.de/scin.html](http://www.kometschuh.de/scin.html)
 * [http://www.kometschuh.de/technical%20jQuery.scin.pdf](http://www.kometschuh.de/technical%20jQuery.scin.pdf)
+
+### demo pages:
+* [www.kometschuh.de/scin/index.html](www.kometschuh.de/scin/index.html)
+* [http://www.kometschuh.de/References.html](http://www.kometschuh.de/References.html)
