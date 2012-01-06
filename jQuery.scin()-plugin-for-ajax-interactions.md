@@ -3,6 +3,8 @@
 * Preload HTML content and enhance page loading and changing.
 * The Javascript is unobtrusive, if JS is not available the website is working anyway with the common doing.
 
+![jquery.scin()](http://wwwkometschuh/img/technical-jQuery.scin/slide-4.gif)
+
 ## abstract:
 The network circle time should overlayed with the watch and read time.
 
