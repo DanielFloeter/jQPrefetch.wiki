@@ -1,6 +1,6 @@
 Bugtracker:
 
-
+* #002 (2012-08-19, v.0.9.2.0): .ajax do not work with file Url, needs localhost-server url
 
 
 Fixed:
