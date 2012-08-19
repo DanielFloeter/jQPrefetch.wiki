@@ -1,4 +1,8 @@
 version 0.9.2.0
+* 2012-08-18: use jQuery selector as container-selector ($.fn.skin instead $.skin)
+* 2012-08-18: rename: settings.ajaxContainer in settings.ajaxFindInUrl
+* 2012-08-18: rename: settings.ajaxURL in settings.ajaxUrlString
+* 2012-08-18: rename: settings.ajaxAnchors in settings.ajaxTag
 * 2012/07/19: object-mapping: store preloaded HTML content in objects and append to document if needed
 * -> object-mapping: use .replaceWith() instead display:none/display:block
 * -> object-mapping: no parent div is needed
