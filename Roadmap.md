@@ -4,5 +4,6 @@
 * link-in-link depth (added: 2012/08/08)
 * link-in-links; append to mapper array (added: 2012/08/12)
 * preloading steps (added: 2012/08/08)
+started:
 * monitoring concept (added: 2012/07/29)
 * mapping objects (added: 2012/07/29)
