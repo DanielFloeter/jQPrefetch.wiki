@@ -3,11 +3,9 @@ settings.Anchor = html element name
 
 settings.Location = attribut value in settings.Anchor
 
-Link = settings.Anchor + settings.Location
-
 Container = jQuery selector find in Link
 
-### Ajax = Link + Container
+### Ajax = settings.Anchor + settings.Location + Container
 
 ## Interfaces:
 Trigger bind on document:
