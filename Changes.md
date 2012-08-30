@@ -1,3 +1,11 @@
+## New Features
+Version 0.9.2.0
+* objects-mapping: no parent div is needed, use .replaceWith() instead display:none/display:block
+
+Version 0.9.1.0
+* trigger bind on document (monitoring concept)
+
+## Changes
 version 0.9.2.0
 * 2012-08-18: use jQuery selector as container-selector ($.fn.skin instead $.skin)
 * 2012-08-18: rename: settings.ajaxContainer in settings.ajaxFindInUrl
