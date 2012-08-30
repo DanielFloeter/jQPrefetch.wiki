@@ -1,8 +1,8 @@
 Ajax = Link + Container
 
-Link = Anchor + Location
+Link = settings.Anchor + settings.Location
 
-Container = find in Link
+Container = jQuery selector find in Link
 
 ## Interfaces:
 Trigger bind on document:
