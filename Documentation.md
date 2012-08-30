@@ -1,7 +1,7 @@
 ##Ajax
-settings.Anchor = html element
+settings.Anchor = html element name
 
-settings.Location = attribut from settings.Anchor
+settings.Location = attribut value in settings.Anchor
 
 Link = settings.Anchor + settings.Location
 
