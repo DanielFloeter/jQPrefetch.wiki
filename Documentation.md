@@ -1,3 +1,4 @@
+##Ajax
 Link = settings.Anchor + settings.Location (I)
 
 Container = jQuery selector find in Link (II)
