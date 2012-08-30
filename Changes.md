@@ -1,6 +1,7 @@
 ## New Features
 Version 0.9.2.x
 * objects-mapping: no parent div is needed, use .replaceWith() instead display:none/display:block
+* rename settings and interfaces for better readability
 
 Version 0.9.1.x
 * trigger bind on document (monitoring concept)
