@@ -1,5 +1,7 @@
 Ajax = Link + Container
+
 Link = Anchor + Location
+
 Container = find in Link
 
 ## Interfaces:
