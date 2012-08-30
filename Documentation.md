@@ -1,4 +1,8 @@
 ##Ajax
+settings.Anchor = html element
+
+settings.Location = attribut from settings.Anchor
+
 Link = settings.Anchor + settings.Location
 
 Container = jQuery selector find in Link
