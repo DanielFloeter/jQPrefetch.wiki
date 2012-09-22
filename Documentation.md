@@ -1,4 +1,4 @@
-##Ajax
+## Ajax Functionality
 settings.AjaxAnchor = html tag name, commonly an anchor
 
 settings.AjaxHref = hyper reference to build with settings.AjaxAnchor a link
