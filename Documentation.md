@@ -1,11 +1,11 @@
 ##Ajax
-settings.Anchor = html element name
+settings.AjaxAnchor = html tag name, commonly an anchor
 
-settings.Location = attribut value in settings.Anchor
+settings.AjaxHref = hyper reference to build with settings.AjaxAnchor a link
 
-Container = jQuery selector find in Link
+settings.AjaxContainer = jQuery selector find and replaceWith current
 
-### Ajax = settings.Anchor + settings.Location + Container
+### Ajax = settings.AjaxAnchor + settings.AjaxHref + settings.AjaxContainer
 
 ## Interfaces:
 Trigger bind on document:
