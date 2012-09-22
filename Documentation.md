@@ -9,7 +9,7 @@ settings.AjaxContainer = jQuery selector find and replaceWith current
 
 ### Ajax = settings.AjaxAnchor + settings.AjaxHref + settings.AjaxContainer
 
-## Interfaces:
+## Public Interfaces:
 Trigger bind on document:
 * allPreLoaded
 * preLoadedLinks
