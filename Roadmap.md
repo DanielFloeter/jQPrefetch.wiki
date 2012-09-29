@@ -10,6 +10,7 @@ started:
 * mapping objects (added: 2012/07/29)
 
 
+
 TODOs
 * use same class name in navigation as page name (settings.ajaxTags). It do not work with index!
 * show preload-image for state Link and loading
