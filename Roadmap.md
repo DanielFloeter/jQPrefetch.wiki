@@ -11,7 +11,7 @@ started:
 
 
 
-TODOs
+TODOs:
 * use same class name in navigation as page name (settings.ajaxTags). It do not work with index!
 * show preload-image for state Link and loading
 * indicats after scanHTML(). (It means all visible/reachable links were ready for use interactions). It was called after window.load!
