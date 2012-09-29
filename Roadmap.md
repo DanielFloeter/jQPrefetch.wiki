@@ -8,3 +8,12 @@
 started:
 * monitoring concept (added: 2012/07/29)
 * mapping objects (added: 2012/07/29)
+
+
+TODOs
+* use same class name in navigation as page name (settings.ajaxTags). It do not work with index!
+* show preload-image for state Link and loading
+* indicats after scanHTML(). (It means all visible/reachable links were ready for use interactions). It was called after window.load!
+* -> Decision: Check if clicked link is in aLink-array, e.g. with link-in-links? ( after/while throw the setAcitve-event window.load.)
+* additional for existing .replaceWith, new .append
+* call handler, own urls, urls in a array (use with DBs)
