@@ -4,3 +4,4 @@ References:
 * http://www.landkinder-karlsruhe.de/
 * http://www.physiomobil-ka.de/
 * http://www.milkrun-ka.de/
+* http://www.skinjs.de/
