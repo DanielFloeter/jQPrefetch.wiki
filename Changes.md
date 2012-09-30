@@ -9,6 +9,7 @@ Version 0.9.1.x
 ## Changes
 version 0.9.2.2
 * 2012-09-30: use closest() instead of find() if sknContainer have only body as parent
+
 version 0.9.2.1
 * 2012-08-18: deprecated: settings.ajaxFindInUrl -> use the same string as jQuery selector, it's the Container
 * 2012-08-18: rename: settings.ajaxUrlString in settings.ajaxHref
