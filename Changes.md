@@ -8,6 +8,9 @@ Version 0.9.1.x
 * Trigger bind on document (monitoring concept)
 
 ## Changes
+version 0.9.2.3
+* 2012-12-10: Caching Object: Use localStorage
+
 version 0.9.2.2
 * 2012-09-30: Use closest() instead of find() if sknContainer have only body as parent
 
