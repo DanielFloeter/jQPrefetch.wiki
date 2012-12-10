@@ -1,6 +1,6 @@
 ## New Features
 Version 0.9.2.x
-* Use loacalStorage if supported. Use the caching object as fallback
+* Use loacalStorage if supported. Use the Caching object as fallback
 * Caching object: no parent div is needed and use .replaceWith() instead display:none/display:block
 * Rename settings and interfaces for better readability
 
