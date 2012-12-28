@@ -6,7 +6,7 @@
 * Preloading steps (added: 2012/08/08)
 
 started:
-* Monitoring concept (added: 2012/07/29)
+* Monitoring concept: Optionally presenting custom UI (added: 2012/07/29)
 * Caching object (added: 2012/07/29)
 
 
