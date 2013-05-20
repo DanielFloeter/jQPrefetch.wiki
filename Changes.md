@@ -1,5 +1,6 @@
 ## New Features
 Version 0.9.2.x
+* Convert images to dataUrl
 * Caching object: Use loacalStorage if supported. Use the Caching object as fallback
 * Caching object: No parent div is needed and use .replaceWith() instead display:none/display:block
 * Rename settings And interfaces for better readability
@@ -9,6 +10,8 @@ Version 0.9.1.x
 
 ## Changes
 version 0.9.2.3
+* 2013-05-20: Convert images to dataUrl
+* 2013-05-20: Don't store in WebStorage. Use WebStorage only for persistant storage.
 * 2012-12-10: Caching Object: Use localStorage
 
 version 0.9.2.2
