@@ -1,4 +1,4 @@
-## New Features
+## Core Features
 Version 0.9.2.x
 * Update Url/location
 * (Convert images to dataUrl) temp. not supported
