@@ -1,7 +1,8 @@
 ## New Features
 Version 0.9.2.x
-* Convert images to dataUrl
-* Caching object: Use loacalStorage if supported. Use the Caching object as fallback
+* Update Url/location
+* (Convert images to dataUrl) temp. not supported
+* (Caching object: Use loacalStorage if supported. Use the Caching object as fallback) temp. not supported
 * Caching object: No parent div is needed and use .replaceWith() instead display:none/display:block
 * Rename settings And interfaces for better readability
 
@@ -10,6 +11,9 @@ Version 0.9.1.x
 
 ## Changes
 version 0.9.2.3
+* 2014-01-07: Update Url/location
+              Event listener for the Url/location change (browser- or mouse forward-/ backward buttons)
+              New Setting "pageExtension" (adjustmen for PHP, Aspx, no extension, ...)
 * 2013-05-20: Convert images to dataUrl
 * 2013-05-20: Don't store in WebStorage. Use WebStorage only for persistant storage.
 * 2012-12-10: Caching Object: Use localStorage
