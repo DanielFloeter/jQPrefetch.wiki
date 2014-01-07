@@ -1,4 +1,4 @@
-## Core Features
+## New Core Features
 Version 0.9.2.x
 * Update Url/location
 * (Convert images to dataUrl) temp. not supported
@@ -9,7 +9,7 @@ Version 0.9.2.x
 Version 0.9.1.x
 * Trigger bind on document (monitoring concept)
 
-## Changes
+#### Changes
 version 0.9.2.3
 * 2014-01-07: Update Url/location
 * 2014-01-07: Event listener for the Url/location change (browser- or mouse forward-/ backward buttons)
