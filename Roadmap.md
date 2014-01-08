@@ -1,5 +1,5 @@
 Roadmap:
-* Sizzle (http://sizzlejs.com/) &copy; powerd Search-engine
+* Sizzle (http://sizzlejs.com/) &copy; powerd Search-engine (added: 2014/01/08)
 * Use WebStorage for persistant storage
 * Settings: preventPreloading, but store HTML-objects if clicked: links which clickt more than twice have to load only once (added: 2012/08/18)
 * Add controller for user events and events from View; MVC concept (added: 2012/08/12)
